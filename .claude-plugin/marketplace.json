@@ -25,6 +25,26 @@
         "animacion blender con ia",
         "skills claude code"
       ]
+    },
+    {
+      "name": "pixel-art-animation-generator",
+      "source": {
+        "source": "git-subdir",
+        "url": "youtube-shorts-skills/claude-pixel-art-animation-generator",
+        "path": "claude"
+      },
+      "description": "Crea animación pixel art con IA gratis: videos explicativos animados con Claude o ChatGPT para tu canal faceless, con zoom al cuerpo y en bucle.",
+      "homepage": "https://youtube-shorts-skills.github.io/claude-pixel-art-animation-generator/",
+      "keywords": [
+        "crear animacion pixel art con ia",
+        "animacion pixel art",
+        "pixel art con ia",
+        "pixel art claude code skill",
+        "pixel art animation claude",
+        "como hacer animaciones pixel art con ia",
+        "animaciones pixel art gratis",
+        "videos explicativos animados con ia"
+      ]
     }
   ]
 }
